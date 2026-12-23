@@ -1,0 +1,17 @@
+data/
+models/
+results/*
+!results/reference_metrics.csv
+
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.npz
+*.pkl
+
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
